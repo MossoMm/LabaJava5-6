@@ -1,0 +1,20 @@
+### 1. Получить все партии
+GET http://localhost:8080/api/parties
+
+### 2. Создать новую партию
+POST http://localhost:8080/api/parties
+Content-Type: application/json
+
+{
+  "article": "DEMO-001",
+  "name": "Демонстрационная партия",
+  "quantity": 999,
+  "cell": "Z99",
+  "date": "2026-12-11",
+  "type": "REGULAR",
+  "country": null,
+  "customsCode": null
+}
+
+### 3. Получить снимок хеш-таблицы (для визуализации в клиенте)
+GET http://localhost:8080/api/parties/snapshot
